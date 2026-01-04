@@ -1,0 +1,22 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  margin: 0;
+  font-family: 'Courier New', monospace;
+}
+
+.contenedor-reloj {
+  background-color: white;
+  padding: 30px 60px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.2);
+}
+
+#reloj {
+  font-size: 200px;
+  color: #333;
+  letter-spacing: 2px;
+}
